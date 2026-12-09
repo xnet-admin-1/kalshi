@@ -1,0 +1,1927 @@
+{
+  "verified_at": "2026-12-09T02:13:50.044400+00:00",
+  "environment": "demo",
+  "api_key_id": "<redacted>",
+  "predictions_rest_reads": {
+    "GET /account/limits": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "grants",
+          "read",
+          "usage_tier",
+          "write"
+        ]
+      }
+    },
+    "GET /account/api_usage_level/volume_progress": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "volume_progress"
+        ]
+      }
+    },
+    "GET /account/endpoint_costs": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "default_cost",
+          "endpoint_costs"
+        ]
+      }
+    },
+    "GET /api_keys": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "api_keys"
+        ]
+      }
+    },
+    "GET /exchange/status": {
+      "status": 503,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "exchange_active",
+          "trading_active"
+        ]
+      }
+    },
+    "GET /exchange/schedule": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "schedule"
+        ]
+      }
+    },
+    "GET /exchange/user_data_timestamp": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "as_of_time"
+        ]
+      }
+    },
+    "GET /series/fee_changes": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "series_fee_change_arr"
+        ]
+      }
+    },
+    "GET /search/tags_by_categories": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "tags_by_categories"
+        ]
+      }
+    },
+    "GET /search/filters_by_sport": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "filters_by_sports",
+          "sport_ordering"
+        ]
+      }
+    },
+    "GET /markets": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "cursor",
+          "markets"
+        ]
+      }
+    },
+    "GET /events": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "550",
+        "X-Ratelimit-Reset": "0.25"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "events",
+          "milestones"
+        ]
+      }
+    },
+    "GET /events/multivariate": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "events"
+        ]
+      }
+    },
+    "GET /events/fee_changes": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "cursor",
+          "event_fee_changes"
+        ]
+      }
+    },
+    "GET /series": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "series"
+        ]
+      }
+    },
+    "GET /markets/trades": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "550",
+        "X-Ratelimit-Reset": "0.25"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "trades"
+        ]
+      }
+    },
+    "GET /weather_point_markets/availability": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "domains",
+          "enabled",
+          "max_window_days",
+          "max_window_hours",
+          "variables"
+        ]
+      }
+    },
+    "GET /concert_cancellation_markets/availability": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "covers",
+          "enabled",
+          "max_days_ahead",
+          "metros"
+        ]
+      }
+    },
+    "GET /concert_cancellation_markets/concerts": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "concerts",
+          "page",
+          "total_pages"
+        ]
+      }
+    },
+    "GET /concert_cancellation_markets/concerts/search": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "concerts"
+        ]
+      }
+    },
+    "GET /flight_disruption_markets/availability": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "covers",
+          "delay_bases",
+          "delay_step_minutes",
+          "departure_countries",
+          "enabled",
+          "max_days_ahead",
+          "max_delay_minutes",
+          "min_lead_minutes"
+        ]
+      }
+    },
+    "GET /multivariate_event_collections": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "multivariate_contracts"
+        ]
+      }
+    },
+    "GET /milestones": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "cursor",
+          "milestones"
+        ]
+      }
+    },
+    "GET /structured_targets": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "cursor",
+          "structured_targets"
+        ]
+      }
+    },
+    "GET /live_data/weather/{city}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "city",
+          "config_version",
+          "timeseries",
+          "units"
+        ]
+      }
+    },
+    "GET /live_data/weather/{city}/calibrations": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "calibrations",
+          "city",
+          "units"
+        ]
+      }
+    },
+    "GET /incentive_programs": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "incentive_programs",
+          "next_cursor"
+        ]
+      }
+    },
+    "GET /incentive_schedules": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "schedules"
+        ]
+      }
+    },
+    "GET /dlp_programs": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "bidding_periods",
+          "incentivized_series"
+        ]
+      }
+    },
+    "GET /historical/cutoff": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "market_positions_last_updated_ts",
+          "market_settled_ts",
+          "orders_updated_ts",
+          "trades_created_ts"
+        ]
+      }
+    },
+    "GET /historical/markets": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "cursor",
+          "markets"
+        ]
+      }
+    },
+    "GET /historical/trades": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "trades"
+        ]
+      }
+    },
+    "GET /historical/orders": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "orders"
+        ]
+      }
+    },
+    "GET /historical/fills": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "fills"
+        ]
+      }
+    },
+    "GET /historical/positions": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "570",
+        "X-Ratelimit-Reset": "0.15"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "event_positions",
+          "market_positions"
+        ]
+      }
+    },
+    "GET /portfolio/balance": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "10",
+        "X-Ratelimit-Remaining": "0",
+        "X-Ratelimit-Reset": "1"
+      },
+      "shape": {
+        "keys": [
+          "balance",
+          "balance_breakdown",
+          "balance_dollars",
+          "portfolio_value",
+          "portfolio_value_dollars",
+          "updated_ts"
+        ]
+      }
+    },
+    "GET /portfolio/subaccounts/balances": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "subaccount_balances"
+        ]
+      }
+    },
+    "GET /portfolio/subaccounts/netting": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "netting_configs"
+        ]
+      }
+    },
+    "GET /portfolio/subaccounts/transfers": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "570",
+        "X-Ratelimit-Reset": "0.15"
+      },
+      "shape": {
+        "keys": [
+          "transfers"
+        ]
+      }
+    },
+    "GET /portfolio/intra_exchange_instance_transfers": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "transfers"
+        ]
+      }
+    },
+    "GET /portfolio/target_balance_allocation": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "allocations",
+          "resting_margin_reservation"
+        ]
+      }
+    },
+    "GET /portfolio/positions": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "570",
+        "X-Ratelimit-Reset": "0.15"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "event_positions",
+          "market_positions"
+        ]
+      }
+    },
+    "GET /portfolio/settlements": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "settlements"
+        ]
+      }
+    },
+    "GET /portfolio/fills": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "fills"
+        ]
+      }
+    },
+    "GET /portfolio/orders": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "570",
+        "X-Ratelimit-Reset": "0.15"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "orders"
+        ]
+      }
+    },
+    "GET /portfolio/deposits": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "deposits"
+        ]
+      }
+    },
+    "GET /portfolio/withdrawals": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "withdrawals"
+        ]
+      }
+    },
+    "GET /portfolio/credit_history": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "570",
+        "X-Ratelimit-Reset": "0.15"
+      },
+      "shape": {
+        "keys": [
+          "credits",
+          "cursor"
+        ]
+      }
+    },
+    "GET /portfolio/summary/total_resting_order_value": {
+      "status": 403,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "permission_denied",
+          "message": "You do not have permission to perform this action",
+          "details": "Please make sure you are logged in with the correct account. Contact support if you believe this is an error."
+        }
+      }
+    },
+    "GET /portfolio/order_groups": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": []
+      }
+    },
+    "GET /portfolio/orders/queue_positions": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "queue_positions"
+        ]
+      }
+    },
+    "GET /communications/id": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "communications_id"
+        ]
+      }
+    },
+    "GET /communications/rfqs": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "rfqs"
+        ]
+      }
+    },
+    "GET /communications/quotes (unfiltered)": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "Either_creator_user_id_or_rfq_creator_user_id_must_be_filled.",
+          "message": "Either creator_user_id or rfq_creator_user_id must be filled."
+        }
+      }
+    },
+    "GET /communications/quotes/stats": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "10",
+        "X-Ratelimit-Remaining": "0",
+        "X-Ratelimit-Reset": "1"
+      },
+      "shape": {
+        "keys": [
+          "batch",
+          "single"
+        ]
+      }
+    },
+    "GET /communications/rfq_batches": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "580",
+        "X-Ratelimit-Reset": "0.1"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "rfq_batches"
+        ]
+      }
+    },
+    "GET /communications/block-trade-proposals": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "block_trade_proposals"
+        ]
+      }
+    },
+    "GET /communications/quotes (filtered)": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "570",
+        "X-Ratelimit-Reset": "0.15"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "You_cannot_request_the_quotes_of_another_user.",
+          "message": "You cannot request the quotes of another user."
+        }
+      }
+    },
+    "GET /markets/orderbooks (repeated)": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "orderbooks"
+        ]
+      },
+      "note": "returned 3 books"
+    },
+    "GET /markets/orderbooks (csv)": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "orderbooks"
+        ]
+      },
+      "note": "CSV treated as single ticker string: KXUSDSGDAH-26DEC090300-1.2952,KXUSDSGDAH-26DEC090300-1.2950,KXUSDSGDAH-26DEC090300-1.2948"
+    },
+    "GET /markets/{ticker}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "market"
+        ]
+      }
+    },
+    "GET /markets/{ticker}/orderbook": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "orderbook_fp"
+        ]
+      }
+    },
+    "GET /markets/candlesticks": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "530",
+        "X-Ratelimit-Reset": "0.35"
+      },
+      "shape": {
+        "keys": [
+          "markets"
+        ]
+      }
+    },
+    "GET /series/{series_ticker}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "series"
+        ]
+      }
+    },
+    "GET /series/{series_ticker}/markets/{ticker}/candlesticks": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "500",
+        "X-Ratelimit-Reset": "0.5"
+      },
+      "shape": {
+        "keys": [
+          "candlesticks",
+          "ticker"
+        ]
+      }
+    },
+    "GET /events/{event_ticker}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "event",
+          "markets"
+        ]
+      }
+    },
+    "GET /events/{event_ticker}/metadata": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "featured_image_url",
+          "image_url",
+          "market_details",
+          "settlement_sources"
+        ]
+      }
+    },
+    "GET /series/{series_ticker}/events/{ticker}/candlesticks": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "478",
+        "X-Ratelimit-Reset": "0.61"
+      },
+      "shape": {
+        "keys": [
+          "adjusted_end_ts",
+          "market_candlesticks",
+          "market_tickers"
+        ]
+      }
+    },
+    "GET /series/{series_ticker}/events/{ticker}/forecast_percentile_history": {
+      "status": 400,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "bad_request",
+          "message": "bad request"
+        }
+      }
+    },
+    "GET /portfolio/positions/{ticker}/exit_trigger": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "exit_trigger",
+          "exit_triggers"
+        ]
+      }
+    },
+    "GET /live_data/events/{event_ticker}": {
+      "status": 404,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "510",
+        "X-Ratelimit-Reset": "0.45"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "not_found",
+          "message": "not found"
+        }
+      }
+    },
+    "GET /historical/markets/{ticker}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "market"
+        ]
+      }
+    },
+    "GET /historical/markets/{ticker}/candlesticks": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "483",
+        "X-Ratelimit-Reset": "0.585"
+      },
+      "shape": {
+        "keys": [
+          "candlesticks",
+          "ticker"
+        ]
+      }
+    },
+    "GET /milestones/{milestone_id}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "milestone"
+        ]
+      }
+    },
+    "GET /live_data/milestone/{milestone_id}": {
+      "status": 404,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "not_found",
+          "message": "not found"
+        }
+      }
+    },
+    "GET /live_data/batch": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "live_datas"
+        ]
+      }
+    },
+    "GET /structured_targets/{structured_target_id}": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "structured_target"
+        ]
+      }
+    },
+    "GET /multivariate_event_collections/{collection_ticker}": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "600"
+      },
+      "shape": {
+        "keys": [
+          "multivariate_contract"
+        ]
+      }
+    }
+  },
+  "predictions_write_lifecycle": {
+    "test_ticker": "KXWARMING-50",
+    "steps": {
+      "POST /portfolio/events/orders": {
+        "status": 503,
+        "ratelimit": {
+          "X-Ratelimit-Cost": "10",
+          "X-Ratelimit-Limit": "100",
+          "X-Ratelimit-Remaining": "90",
+          "X-Ratelimit-Reset": "0.1"
+        },
+        "shape": {
+          "keys": [
+            "error"
+          ],
+          "error": {
+            "code": "service_unavailable",
+            "message": "service_unavailable"
+          }
+        }
+      }
+    },
+    "pre_balance_dollars": "7.0890",
+    "pre_resting_orders": 0,
+    "pre_order_groups": 0,
+    "matching_engine_unavailable": {
+      "status": 503,
+      "body": {
+        "error": {
+          "code": "service_unavailable",
+          "message": "service_unavailable"
+        }
+      }
+    },
+    "post_balance_dollars": "7.0890",
+    "post_resting_orders": 0,
+    "post_order_groups": 0,
+    "cleanup_ok": true
+  },
+  "perps_rest_reads": {
+    "GET /account/limits/perps": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "grants",
+          "read",
+          "usage_tier",
+          "write"
+        ]
+      }
+    },
+    "GET /margin/enabled": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "enabled"
+        ]
+      }
+    },
+    "GET /margin/exchange/status": {
+      "status": 503,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "exchange_active",
+          "trading_active"
+        ]
+      }
+    },
+    "GET /margin/markets": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "markets"
+        ]
+      }
+    },
+    "GET /margin/markets/{ticker}": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "370",
+        "X-Ratelimit-Reset": "0.075"
+      },
+      "shape": {
+        "keys": [
+          "market"
+        ]
+      }
+    },
+    "GET /margin/markets/{ticker}/orderbook": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "orderbook"
+        ]
+      }
+    },
+    "GET /margin/markets/orderbooks (csv)": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "orderbooks"
+        ]
+      }
+    },
+    "GET /margin/markets/orderbooks (repeated)": {
+      "status": 400,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "msg"
+        ],
+        "msg": "Invalid format for parameter tickers: parameter 'tickers' is not exploded, but is specified multiple times"
+      }
+    },
+    "GET /margin/markets/schedules": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "370",
+        "X-Ratelimit-Reset": "0.075"
+      },
+      "shape": {
+        "keys": [
+          "KXAAPLPERP1",
+          "KXSOLPERP1"
+        ]
+      }
+    },
+    "GET /margin/markets/{ticker}/candlesticks": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "349",
+        "X-Ratelimit-Reset": "0.128"
+      },
+      "shape": {
+        "keys": [
+          "candlesticks",
+          "ticker"
+        ]
+      }
+    },
+    "GET /margin/trades": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "trades"
+        ]
+      }
+    },
+    "GET /margin/balance": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "5",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "375",
+        "X-Ratelimit-Reset": "0.063"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "invalid_parameters",
+          "message": "invalid parameters",
+          "details": "user is not enabled for margin trading"
+        }
+      }
+    },
+    "GET /margin/positions": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "positions"
+        ]
+      }
+    },
+    "GET /margin/orders": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "orders"
+        ]
+      }
+    },
+    "GET /margin/fills": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "370",
+        "X-Ratelimit-Reset": "0.075"
+      },
+      "shape": {
+        "keys": [
+          "cursor",
+          "fills"
+        ]
+      }
+    },
+    "GET /margin/order_groups": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": []
+      }
+    },
+    "GET /margin/risk": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "invalid_parameters",
+          "message": "invalid parameters",
+          "details": "user is not enabled for margin trading"
+        }
+      }
+    },
+    "GET /margin/risk_parameters": {
+      "status": 200,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "initial_margin_multiplier",
+          "liquidation_margin_ratio_threshold",
+          "queue_entry_margin_ratio_threshold"
+        ]
+      }
+    },
+    "GET /margin/notional_risk_limit": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "370",
+        "X-Ratelimit-Reset": "0.075"
+      },
+      "shape": {
+        "keys": [
+          "current_usage_by_market_ticker",
+          "default_notional_value_risk_limit",
+          "notional_value_risk_limits_by_market_ticker",
+          "total_current_usage"
+        ]
+      }
+    },
+    "GET /margin/fee_tiers": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "maker_fee_rates",
+          "taker_fee_rates"
+        ]
+      }
+    },
+    "GET /margin/fee_tier_rates": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "permission_denied",
+          "message": "permission denied",
+          "details": "this endpoint requires a margin-enabled account"
+        }
+      }
+    },
+    "GET /margin/funding_rates/estimate": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "next_funding_time"
+        ]
+      }
+    },
+    "GET /margin/funding_rates/historical": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "funding_rates"
+        ]
+      }
+    },
+    "GET /margin/funding_rates/premium_index": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "370",
+        "X-Ratelimit-Reset": "0.075"
+      },
+      "shape": {
+        "keys": [
+          "points"
+        ]
+      }
+    },
+    "GET /margin/funding_history": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400",
+        "X-Ratelimit-Remaining": "370",
+        "X-Ratelimit-Reset": "0.075"
+      },
+      "shape": {
+        "keys": [
+          "funding_history"
+        ]
+      }
+    },
+    "GET /margin/corporate_actions": {
+      "status": 200,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "corporate_actions"
+        ]
+      }
+    },
+    "GET /margin/corporate_action_payment_history (no params)": {
+      "status": 400,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "msg"
+        ],
+        "msg": "Query argument start_date is required, but not found"
+      }
+    },
+    "GET /margin/corporate_action_payment_history": {
+      "status": 400,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "msg"
+        ],
+        "msg": "Query argument end_date is required, but not found"
+      }
+    },
+    "GET /margin/cross/positions/{ticker}/exit_trigger": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "margin_disabled:_permission_denied",
+          "message": "margin disabled: permission denied"
+        }
+      }
+    },
+    "GET /margin/isolated/positions/{ticker}/exit_trigger": {
+      "status": 403,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "10",
+        "X-Ratelimit-Limit": "400"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "isolated_margin_disabled:_permission_denied",
+          "message": "isolated margin disabled: permission denied"
+        }
+      }
+    }
+  },
+  "other_surfaces": {
+    "GET /cfbenchmarks/values": {
+      "status": 503,
+      "ratelimit": {
+        "X-Ratelimit-Cost": "50",
+        "X-Ratelimit-Limit": "600",
+        "X-Ratelimit-Remaining": "540",
+        "X-Ratelimit-Reset": "0.3"
+      },
+      "shape": {
+        "keys": [
+          "error"
+        ],
+        "error": {
+          "code": "service_unavailable",
+          "message": "service_unavailable"
+        }
+      }
+    },
+    "GET klear /margin/active_obligations (no token)": {
+      "status": 401,
+      "ratelimit": {},
+      "shape": {
+        "keys": [
+          "code",
+          "message"
+        ],
+        "code": "missing_parameters",
+        "message": "missing parameters"
+      }
+    },
+    "hosted_mcp": {
+      "initialize_status": 200,
+      "tools_count": 23,
+      "tools": [
+        {
+          "name": "create_price_alert",
+          "title": "Create price alert",
+          "scopes": [
+            {
+              "scopes": [
+                "write::mcp_alerts"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "delete_price_alert",
+          "title": "Delete price alert",
+          "scopes": [
+            {
+              "scopes": [
+                "write::mcp_alerts"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_balance",
+          "title": "Get account balance",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_event_odds",
+          "title": "Get event odds",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_fills",
+          "title": "Get recent fills",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_market",
+          "title": "Get market details",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_market_links",
+          "title": "Get market links",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_market_orderbook",
+          "title": "Get market order book",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_orders",
+          "title": "Get recent orders",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_balance",
+          "title": "Get perps balance",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_fills",
+          "title": "Get recent perps fills",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_market",
+          "title": "Get perps market details",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_market_links",
+          "title": "Get perps market links",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_market_orderbook",
+          "title": "Get perps order book",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_orders",
+          "title": "Get recent perps orders",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_positions",
+          "title": "Get perps positions",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_perps_risk",
+          "title": "Get perps leverage and liquidation estimates",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_positions",
+          "title": "Get positions",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_price_alerts",
+          "title": "Get price alerts",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_alerts"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "get_settlements",
+          "title": "Get recent settlements",
+          "scopes": [
+            {
+              "scopes": [
+                "read::mcp_portfolio"
+              ],
+              "type": "oauth2"
+            }
+          ]
+        },
+        {
+          "name": "search_markets",
+          "title": "Search prediction markets",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "search_perps_markets",
+          "title": "Search perps markets",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        },
+        {
+          "name": "submit_feedback",
+          "title": "Send feedback to Kalshi",
+          "scopes": [
+            {
+              "type": "noauth"
+            }
+          ]
+        }
+      ],
+      "search_markets_call_status": 200
+    }
+  },
+  "websockets": {
+    "predictions_ws_json": {
+      "connected": true,
+      "received_types": [
+        "subscribed",
+        "orderbook_snapshot",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "ok",
+        "event_lifecycle",
+        "multivariate_market_lifecycle",
+        "event_lifecycle",
+        "multivariate_market_lifecycle",
+        "event_lifecycle"
+      ],
+      "update_and_unsub": [
+        "multivariate_market_lifecycle",
+        "unsubscribed",
+        "rfq_deleted",
+        "rfq_created"
+      ]
+    },
+    "predictions_ws_sbe": {
+      "negotiated_protocol": "kalshi.predictions.sbe.v1",
+      "first_binary_header": {
+        "bytes": 223,
+        "blockLength": 57,
+        "templateId": 1,
+        "schemaId": 1,
+        "version": 1
+      }
+    },
+    "predictions_user_ws": {
+      "connected": true,
+      "responses": [
+        {
+          "type": "subscribed",
+          "id": 1,
+          "msg": {
+            "channel": "fill",
+            "sid": 1
+          },
+          "sending_ts_ms": 1796782417589
+        },
+        {
+          "type": "subscribed",
+          "id": 1,
+          "msg": {
+            "channel": "user_orders",
+            "sid": 2
+          },
+          "sending_ts_ms": 1796782417589
+        },
+        {
+          "type": "error",
+          "id": 2,
+          "msg": {
+            "code": 8,
+            "msg": "Unknown channel name"
+          },
+          "sending_ts_ms": 1796782417589
+        }
+      ]
+    },
+    "external_feeds_ws": {
+      "connected": true,
+      "responses": [
+        {
+          "type": "subscribed",
+          "id": 1,
+          "msg": {
+            "channel": "ebattle_scores",
+            "sid": 1
+          },
+          "sending_ts_ms": 1796782419494
+        },
+        {
+          "type": "subscribed",
+          "id": 2,
+          "msg": {
+            "channel": "cfbenchmarks_value",
+            "sid": 2
+          },
+          "sending_ts_ms": 1796782419503
+        },
+        {
+          "type": "subscribed",
+          "id": 3,
+          "msg": {
+            "channel": "cfbenchmarks_value_5hz",
+            "sid": 3
+          },
+          "sending_ts_ms": 1796782419528
+        },
+        {
+          "type": "subscribed",
+          "id": 4,
+          "msg": {
+            "channel": "pyth_value",
+            "sid": 4
+          },
+          "sending_ts_ms": 1796782419528
+        }
+      ]
+    },
+    "margin_ws_json": {
+      "connected": true,
+      "received_types": [
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "subscribed",
+        "orderbook_snapshot",
+        "subscribed",
+        "subscribed",
+        "ticker",
+        "ticker"
+      ]
+    },
+    "margin_ws_sbe": {
+      "negotiated_protocol": "kalshi.margin.sbe.v1",
+      "first_binary_header": {
+        "bytes": 771,
+        "blockLength": 32,
+        "templateId": 1,
+        "schemaId": 2,
+        "version": 1
+      }
+    },
+    "margin_user_ws": {
+      "connected": true,
+      "responses": [
+        {
+          "type": "subscribed",
+          "id": 1,
+          "msg": {
+            "channel": "fill",
+            "sid": 1
+          },
+          "sending_ts_ms": 1796782428518
+        },
+        {
+          "type": "subscribed",
+          "id": 1,
+          "msg": {
+            "channel": "user_orders",
+            "sid": 2
+          },
+          "sending_ts_ms": 1796782428518
+        }
+      ]
+    }
+  },
+  "skipped_or_gated": {
+    "fcm_endpoints": "Requires FCM member access",
+    "klear_scm_endpoints": "Requires Clearing Member Bearer <admin_user_id>:<token>",
+    "fix_and_fix_sbe": "Institutional TLS FIX ports 8228-8233; documented from spec",
+    "post_api_keys": "Skipped to avoid mutating account API keys",
+    "post_subaccounts_and_transfers": "Basic tier; Create Subaccount returns 403 in prod, skipped to avoid mutating balances",
+    "post_account_upgrade": "Skipped to keep demo tier state unchanged",
+    "post_communications_rfqs": "Geo-restricted in demo account region",
+    "post_cover_markets": "Skipped to avoid creating markets",
+    "margin_writes": "Skipped because GET /margin/enabled == false on this demo account"
+  }
+}
